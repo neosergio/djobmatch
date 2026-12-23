@@ -19,8 +19,8 @@ uv run pytest tests/test_matching.py::test_match_is_cached   # one test
 uv run ruff format . && uv run ruff check --fix .            # format + lint
 ```
 
-Tests and `runserver` need a Postgres DB with `pgvector` (see README). Migrations and
-`makemigrations` only need settings to load (a valid `DATABASE_URL` in `.env`, no live
+Tests, `runserver` and `migrate` need a live Postgres DB with `pgvector` (see README).
+`makemigrations` only needs settings to load (a valid `DATABASE_URL` in `.env`, no live
 connection).
 
 ## The core architecture decision (do not violate)
